@@ -1,0 +1,1 @@
+# Hands-on example for implementing the federated data analysis infrastructure using DataSHIELD for two epidemiological studies with harmonised data 
