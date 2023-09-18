@@ -4,6 +4,7 @@
 <img width="122" alt="MDC_logo_V1_RGB-blau" src="https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/f75068e6-5f15-49de-b98e-4b982ab9988f">
 <img width="96" alt="DIfE-Logo_hoch_EN_PNG" src="https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/d9faa90f-43b3-4995-a975-421612bafcb8">
 
+
 **NFDI4Health (National Research Data Infrastructure for personal health data)**
 
 _T5.2 Epidemiology of chronic diseases, T3.7 Distributed data analysis infrastructure_
@@ -15,7 +16,7 @@ _T5.2 Epidemiology of chronic diseases, T3.7 Distributed data analysis infrastru
 **Contact people:** Carolina Schwedhelm ([Carolina.Schwedhelm@mdc-berlin.de](mailto:Carolina.Schwedhelm@mdc-berlin.de)), 
 Sofia Maria Siampani ([SofiaMaria.Siampani@mdc-berlin.de](mailto:SofiaMaria.Siampani@mdc-berlin.de))
 
-**Affiliations:** Max Delbrück Center for Molecular Medicine (MDC), German Institute of Human Nutrition Potsdam-Rehbrücke (DIfE)
+**Affiliations:** Max Delbrück Center for Molecular Medicine (MDC), German Institute of Human Nutrition Potsdam-Rehbrücke (DIfE), Leibniz Institute for Prevention Research and Epidemiology (BIPS)
 
 **Version:** 1.0
 
@@ -44,7 +45,7 @@ The following summarises the necessary steps for the execution of the pilot stud
 
 4 . **Data analyses**: The researcher can start their federated analysis on DataSHIELD using a local R environment.
 
-![image](https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/fa0f8bf5-7ee8-4fbe-8328-e103d9c49ac9)
+![image](https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/1b42459d-419a-44bb-bf15-1f1961e45a45)
 
 **Figure 1:** Steps in the harmonisation and federated data analysis pilot studies in NFDI4Health
 
