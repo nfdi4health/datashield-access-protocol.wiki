@@ -10,7 +10,7 @@ _T5.2 Epidemiology of chronic diseases, T3.7 Distributed data analysis infrastru
 
 **DFG project number: [442326535](https://gepris.dfg.de/gepris/projekt/442326535?language=en)**
 
-**Authors:** Carolina Schwedhelm, Sofia Maria Siampani, Florian Schwarz, Katharina Nimptsch, Matthias Schulze, Tobias Pischon
+**Authors:** Carolina Schwedhelm, Sofia Maria Siampani, Florian Schwarz, Katharina Nimptsch, Matthias Schulze, Tobias Pischon, Hajo Zeeb 
 
 **Contact people:** Carolina Schwedhelm ([Carolina.Schwedhelm@mdc-berlin.de](mailto:Carolina.Schwedhelm@mdc-berlin.de)), 
 Sofia Maria Siampani ([SofiaMaria.Siampani@mdc-berlin.de](mailto:SofiaMaria.Siampani@mdc-berlin.de))
