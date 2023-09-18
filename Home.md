@@ -38,11 +38,11 @@ The following summarises the necessary steps for the execution of the pilot stud
 
 1b. **Setup of distributed data analysis infrastructure**: The DHOs implement the necessary infrastructure including installation and configuration of Opal, R server with DataSHIELD packages and a database engine (e.g. MySQL, MongoDB). 
 
-2. **Data Harmonisation**: The DHOs harmonise their datasets following the harmonisation protocol. The R package “harmonizR” is being used. 
+2 . **Data Harmonisation**: The DHOs harmonise their datasets following the harmonisation protocol. The R package “harmonizR” is being used. 
 
-3. **Preparation of Datasets & Data Upload**: The DHOs upload the data dictionary and the harmonised dataset in their local Opal server. They give permissions to the researcher to analyse the data remotely.
+3 . **Preparation of Datasets & Data Upload**: The DHOs upload the data dictionary and the harmonised dataset in their local Opal server. They give permissions to the researcher to analyse the data remotely.
 
-4. **Data analyses**: The researcher can start their federated analysis on DataSHIELD using a local R environment.
+4 . **Data analyses**: The researcher can start their federated analysis on DataSHIELD using a local R environment.
 
 ![image](https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/fa0f8bf5-7ee8-4fbe-8328-e103d9c49ac9)
 
@@ -111,6 +111,8 @@ With the credentials, which are specific to the analyst, a connection can be ope
 ![image](https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/245eec36-5689-4017-985b-576b9b7ece5d)
 
 **Figure 3:** Login code to connect to ActivE and EPIC datasets
+
+***
 
 
 ![image](https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/4ea63937-c654-4e1a-9190-49e01a6c9ef1)
