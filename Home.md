@@ -3,9 +3,7 @@
 
 <img width="127" alt="nfdi4health" src="https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/7a849c3c-19eb-4aa7-b071-4e910c685c30">
 <img width="122" alt="MDC_logo_V1_RGB-blau" src="https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/f75068e6-5f15-49de-b98e-4b982ab9988f">
-
 <img width="96" alt="DIfE-Logo_hoch_EN_PNG" src="https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/d9faa90f-43b3-4995-a975-421612bafcb8">
-
 <img width="50" alt="BIPS_Logo_englisch" src="https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/221f2b3b-5037-4567-b408-1f59a49a57e9">
 
 
