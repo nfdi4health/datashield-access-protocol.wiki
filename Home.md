@@ -1,8 +1,13 @@
 # Hands-on example for implementing the federated data analysis infrastructure using DataSHIELD for two epidemiological studies with harmonised data
 
+
 <img width="127" alt="nfdi4health" src="https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/7a849c3c-19eb-4aa7-b071-4e910c685c30">
 <img width="122" alt="MDC_logo_V1_RGB-blau" src="https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/f75068e6-5f15-49de-b98e-4b982ab9988f">
 <img width="96" alt="DIfE-Logo_hoch_EN_PNG" src="https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/d9faa90f-43b3-4995-a975-421612bafcb8">
+
+
+![BIPS_Logo_englisch](https://github.com/nfdi4health/datashield-access-protocol/assets/104575409/a15efd11-0311-4b36-834b-e5455de0fdef)
+
 
 
 **NFDI4Health (National Research Data Infrastructure for personal health data)**
